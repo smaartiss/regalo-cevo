@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>per cevo ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="hearts-container"></div>
+    <div id="screen-1" class="screen active">
+        <h1>buon natale, cevo!</h1>
+        <button class="btn" onclick="goToPass()">avanti</button>
+    </div>
+    <div id="screen-2" class="screen hidden">
+        <h2 class="title-low">password per sbloccare il regalo!!!</h2>
+        <div class="pass-box">
+            <input type="text" id="pass-display" readonly placeholder="______">
+            <div class="keypad">
+                <button onclick="pressKey('1')">1</button>
+                <button onclick="pressKey('2')">2</button>
+                <button onclick="pressKey('3')">3</button>
+                <button onclick="pressKey('4')">4</button>
+                <button onclick="pressKey('5')">5</button>
+                <button onclick="pressKey('6')">6</button>
+                <button onclick="pressKey('7')">7</button>
+                <button onclick="pressKey('8')">8</button>
+                <button onclick="pressKey('9')">9</button>
+                <button onclick="pressKey('C')" style="background:#ff8fa3">c</button>
+                <button onclick="pressKey('0')">0</button>
+                <button onclick="checkPass()" style="background:#ff4d6d">ok</button>
+            </div>
+        </div>
+    </div>
+    <div id="screen-3" class="screen hidden">
+        <h2 class="qr-title">regalino dalla tua ceva!!</h2>
+        <div class="qr-wrapper">
+            <div id="qrcode"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
